@@ -1,0 +1,18 @@
+.contact-form {
+  max-width: 600px;
+  margin: auto;
+}
+.form-group {
+  margin-bottom: 1.5rem;
+}
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+}
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 0.8rem;
+  border: 1px solid var(--primary-color);
+  outline: none;
+}
